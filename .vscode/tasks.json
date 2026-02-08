@@ -1,0 +1,42 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "cppbuild",
+			"label": "Build Vacuum Cleaner",
+			"command": "C:/MinGW/bin/g++.exe",
+			"args": [
+				"-fdiagnostics-color=always",
+				"-g",
+				"${workspaceFolder}/main.cpp",
+				"${workspaceFolder}/agent.cpp",
+				"${workspaceFolder}/environment.cpp",
+				"${workspaceFolder}/evaluator.cpp",
+				"${workspaceFolder}/random_num_gen.cpp",
+				"${workspaceFolder}/GUI.cpp",
+				"-I${workspaceFolder}/include",
+				"-L${workspaceFolder}/lib",
+				"-lglui",
+				"-lfreeglut",
+				"-lglu32",
+				"-lopengl32",
+				"-lgdi32",
+				"-lwinmm",
+				"-mwindows",
+				"-o",
+				"${workspaceFolder}/vacuum.exe"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "Builds all vacuum cleaner files with OpenGL/GLUI"
+		}
+	]
+}
